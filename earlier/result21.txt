@@ -1,0 +1,12 @@
+4669107 roots in 1.44s
+row 64 in 15.12s
+row 128 in 28.17s
+row 192 in 41.43s
+row 256 in 54.97s
+row 320 in 69.37s
+row 384 in 82.51s
+sparse row 700 at b=8581, outer=1296, blocks=615
+sparse row 1100 at b=486459, outer=127530, blocks=36090
+sparse row 1400 at b=3462949, outer=797581, blocks=222256
+T=384 outer=13029549 arg=23134466
+PASS A=80000000 W=8000 D=21 h=5 visited=209833548 last=2463 elapsed=137.16

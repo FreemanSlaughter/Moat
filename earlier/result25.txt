@@ -1,0 +1,19 @@
+8443915 roots in 2.77s
+row 64 in 14.20s
+row 128 in 22.82s
+row 192 in 31.26s
+row 256 in 38.49s
+row 320 in 45.68s
+row 384 in 53.47s
+row 448 in 60.81s
+row 512 in 68.21s
+row 576 in 77.44s
+row 640 in 86.63s
+row 704 in 94.59s
+row 768 in 103.21s
+sparse row 900 at b=37601, outer=250, blocks=256
+sparse row 1900 at b=2030251, outer=57393, blocks=16630
+sparse row 2300 at b=74789357, outer=5046642, blocks=1260433
+sparse row 2400 at b=74789321, outer=5046782, blocks=1260564
+T=800 outer=5090497 arg=74789320
+PASS A=150000000 W=8000 D=25 h=5 visited=467651134 last=2461 elapsed=146.92
